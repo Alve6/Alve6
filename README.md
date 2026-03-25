@@ -1,8 +1,12 @@
+## About Me
+
 👋 Hey there, I'm António Pais!
 
 I'm a 3rd-year Informatics and Computing Engineering student at FEUP (Faculty of Engineering, University of Porto).
 
 My academic journey has led me to a strong interest in Computer Graphics, Frontend Development, and UI/UX. I love the challenge of turning complex digital systems into intuitive, accessible, and user-centered experiences.
+
+### Technologies & Tools
 
 #### Programming Languages:
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
